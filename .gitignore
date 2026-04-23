@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Database & Local Storage
+*.db
+.vector_db/
+data/ingestion_vault/milestones/*.md
+!data/ingestion_vault/milestones/.gitkeep
+
+# Excel temporary files
+~$*.xlsx
+
+# Node.js
+node_modules/
+.next/
+out/
+build/
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local

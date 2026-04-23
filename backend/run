@@ -1,0 +1,5 @@
+#!/bin/bash
+export PYTHONPATH=$PYTHONPATH:.
+echo "[INFO] Inyectando configuracion del sistema..."
+echo "[INFO] Iniciando Rappi Intelligence Backend Service..."
+python3 -m uvicorn src.api.main:app --host 0.0.0.0 --port 8000 --reload

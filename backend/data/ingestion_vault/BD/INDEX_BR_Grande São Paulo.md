@@ -1,0 +1,37 @@
+# Análisis de Ciudad: Grande São Paulo (BR)
+
+## 📊 Conexiones
+- **País:** [[INDEX_BR|BR]]
+- **Tags:** #Country/BR #City/Grande São Paulo
+
+## 📍 Zonas en Grande São Paulo
+- [[BR_Grande São Paulo_Barra_funda_Lapa|Barra_funda/Lapa]]
+- [[BR_Grande São Paulo_Jardins_Pinheiros|Jardins/Pinheiros]]
+- [[BR_Grande São Paulo_SP - BAR - Barueri|SP - BAR - Barueri]]
+- [[BR_Grande São Paulo_SP - CPB - Carapicuíba|SP - CPB - Carapicuíba]]
+- [[BR_Grande São Paulo_SP - GRU - Centro|SP - GRU - Centro]]
+- [[BR_Grande São Paulo_SP - GRU - Jardim Matarazzo|SP - GRU - Jardim Matarazzo]]
+- [[BR_Grande São Paulo_SP - GRU - Jardim Pres. Dutra|SP - GRU - Jardim Pres. Dutra]]
+- [[BR_Grande São Paulo_SP - OSC - Baronesa_Jardim Elvira|SP - OSC - Baronesa/Jardim Elvira]]
+- [[BR_Grande São Paulo_SP - OSC - Osasco|SP - OSC - Osasco]]
+- [[BR_Grande São Paulo_SP - SBC - Baeta_Santo André|SP - SBC - Baeta/Santo André]]
+- [[BR_Grande São Paulo_SP - SCS - São Caetano_Sacomã|SP - SCS - São Caetano/Sacomã]]
+- [[BR_Grande São Paulo_SP - SP - Campo Limpo_Capão|SP - SP - Campo Limpo/Capão]]
+- [[BR_Grande São Paulo_SP - SP - Granja Viana|SP - SP - Granja Viana]]
+- [[BR_Grande São Paulo_SP - SP - Itaim Bibi|SP - SP - Itaim Bibi]]
+- [[BR_Grande São Paulo_SP - SP - Itaquera|SP - SP - Itaquera]]
+- [[BR_Grande São Paulo_SP - SP - Jaguará_Pirituba|SP - SP - Jaguará/Pirituba]]
+- [[BR_Grande São Paulo_SP - SP - Jardim Sao Luis|SP - SP - Jardim Sao Luis]]
+- [[BR_Grande São Paulo_SP - SP - Limao_Casa Verde|SP - SP - Limao/Casa Verde]]
+- [[BR_Grande São Paulo_SP - SP - Mandaqui|SP - SP - Mandaqui]]
+- [[BR_Grande São Paulo_SP - SP - Mooca_Tatuapé|SP - SP - Mooca/Tatuapé]]
+- [[BR_Grande São Paulo_SP - SP - Morumbi_Vila Andrade|SP - SP - Morumbi/Vila Andrade]]
+- [[BR_Grande São Paulo_SP - SP - Raposo_Rio Pequeno|SP - SP - Raposo/Rio Pequeno]]
+- [[BR_Grande São Paulo_SP - SP - Santana_Tucuruvi|SP - SP - Santana/Tucuruvi]]
+- [[BR_Grande São Paulo_SP - SP - Santo Amaro_Jabaquara|SP - SP - Santo Amaro/Jabaquara]]
+- [[BR_Grande São Paulo_SP - SP - Socorro_Cidade Dutra|SP - SP - Socorro/Cidade Dutra]]
+- [[BR_Grande São Paulo_SP - SP - Tremembe|SP - SP - Tremembe]]
+- [[BR_Grande São Paulo_SP - SP - Vila Formosa_Carrao|SP - SP - Vila Formosa/Carrao]]
+- [[BR_Grande São Paulo_SP - SP - Vila Matilde_Penha|SP - SP - Vila Matilde/Penha]]
+- [[BR_Grande São Paulo_SP - SP - Vila Medeiros_Vila Maria|SP - SP - Vila Medeiros/Vila Maria]]
+- [[BR_Grande São Paulo_Se_Ipiranga|Se/Ipiranga]]
